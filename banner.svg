@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 160) rotate(90) scale(180 260)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 260) rotate(90) scale(140 280)">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="72" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="60%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowCyan)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowAmber)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Subtle stars -->
+  <circle cx="670" cy="48" r="1.5" fill="#94a3b8" opacity="0.6"/>
+  <circle cx="745" cy="82" r="1.2" fill="#38bdf8" opacity="0.7"/>
+  <circle cx="810" cy="36" r="1.8" fill="#cbd5e1" opacity="0.5"/>
+  <circle cx="1125" cy="54" r="1.5" fill="#38bdf8" opacity="0.6"/>
+  <circle cx="1150" cy="115" r="1.2" fill="#cbd5e1" opacity="0.4"/>
+  <circle cx="630" cy="265" r="1.3" fill="#818cf8" opacity="0.5"/>
+
+  <!-- Left Typography -->
+  <text x="72" y="96" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="2.2">~/asimerdwm</text>
+
+  <text x="72" y="156" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">Asım Erdem Uysal</text>
+
+  <rect x="72" y="176" width="350" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <text x="72" y="216" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="19" font-weight="500">computer engineering student · software developer</text>
+
+  <!-- Subtle tech pills -->
+  <g transform="translate(72, 240)">
+    <rect x="0" y="0" width="84" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="42" y="18.5" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Python</text>
+
+    <rect x="94" y="0" width="72" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="130" y="18.5" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Java</text>
+
+    <rect x="176" y="0" width="118" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="235" y="18.5" text-anchor="middle" fill="#86efac" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Spring Boot</text>
+
+    <rect x="304" y="0" width="114" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="361" y="18.5" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">OpenCV / OCR</text>
+  </g>
+
+  <!-- Right Terminal Card -->
+  <g transform="translate(730, 48)">
+    <rect x="0" y="0" width="400" height="224" rx="12" fill="#0b0f17" stroke="#30363d" stroke-width="1.5"/>
+    <!-- Window bar -->
+    <path d="M 0 12 C 0 5.37258 5.37258 0 12 0 H 388 C 394.627 0 400 5.37258 400 12 V 34 H 0 V 12 Z" fill="#161b22"/>
+    <line x1="0" y1="34" x2="400" y2="34" stroke="#30363d" stroke-width="1"/>
+    <circle cx="20" cy="17" r="5" fill="#ff5f56"/>
+    <circle cx="38" cy="17" r="5" fill="#ffbd2e"/>
+    <circle cx="56" cy="17" r="5" fill="#27c93f"/>
+    <text x="200" y="21" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="12">profile.py</text>
+
+    <!-- Code lines -->
+    <text x="22" y="64" fill="#c084fc" font-family="ui-monospace, monospace" font-size="13.5">class <tspan fill="#38bdf8">Developer</tspan>:</text>
+    <text x="38" y="88" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="13.5">name <tspan fill="#cbd5e1">=</tspan> <tspan fill="#86efac">"Asım Erdem Uysal"</tspan></text>
+    <text x="38" y="112" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="13.5">uni  <tspan fill="#cbd5e1">=</tspan> <tspan fill="#86efac">"MCBÜ Computer Eng."</tspan></text>
+    <text x="38" y="136" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="13.5">city <tspan fill="#cbd5e1">=</tspan> <tspan fill="#86efac">"İzmir, Türkiye"</tspan></text>
+    <text x="38" y="160" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="13.5">focus <tspan fill="#cbd5e1">=</tspan> [</text>
+    <text x="54" y="184" fill="#fcd34d" font-family="ui-monospace, monospace" font-size="13.5">"Backend"<tspan fill="#cbd5e1">, </tspan>"Desktop"<tspan fill="#cbd5e1">, </tspan>"OCR"</text>
+    <text x="38" y="206" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="13.5">]</text>
+  </g>
+</svg>
